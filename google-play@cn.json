@@ -4,10 +4,7 @@
 		{
 			"domain_suffix": [
 				"pixpin.com",
-				"yun.sunup.eu.org",
-				"alist.sunup.eu.org",
-				"mimadb.sunup.eu.org",
-				"mimacp.sunup.eu.org"
+				"googleapis.cn"
 			],
 			"domain": "redirector.c.play.google.com",
 			"domain_regex": [
